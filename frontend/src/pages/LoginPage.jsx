@@ -48,7 +48,7 @@ const LoginPage = () => {
                 </div>
                 <input
                   type="email"
-                  className="input text-base h-12 w-full pl-10 rounded-md border border-base-300 focus:border-pink-300 focus:outline-none hover:border-pink-200 transition-all duration-200 bg-base-100"
+                  className="input text-base h-12 w-full pl-10 rounded-md border border-base-300 focus:border-pink-300 focus:outline-hidden hover:border-pink-200 transition-all duration-200 bg-base-100"
                   placeholder="you@example.com"
                   value={formData.email}
                   onChange={(e) => setFormData({ ...formData, email: e.target.value })}
@@ -67,7 +67,7 @@ const LoginPage = () => {
                 </div>
                 <input
                   type={showPassword ? "text" : "password"}
-                  className="input text-base h-12 w-full pl-10 pr-10 rounded-md border border-base-300 focus:border-pink-300 focus:outline-none hover:border-pink-200 transition-all duration-200 bg-base-100"
+                  className="input text-base h-12 w-full pl-10 pr-10 rounded-md border border-base-300 focus:border-pink-300 focus:outline-hidden hover:border-pink-200 transition-all duration-200 bg-base-100"
                   placeholder="••••••••"
                   value={formData.password}
                   onChange={(e) => setFormData({ ...formData, password: e.target.value })}
